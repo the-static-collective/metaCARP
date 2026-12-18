@@ -1,0 +1,29 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "name": "The Static Collective"
+  },
+  "description": "Play independent creative and analytical instruments through a shared, bounded relational score.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "capabilities": [
+          "Interactive"
+        ],
+        "category": "Productivity",
+        "defaultPrompt": [
+          "Play a relational score across our instruments.",
+          "Listen for an unexpected relationship and return a small useful artifact.",
+          "Compose a score that crosses from digital material to paper or sound."
+        ],
+        "developerName": "The Static Collective",
+        "displayName": "metaCARP",
+        "longDescription": "Compose relational scores, inspect source material, listen to instrument responses, and return bounded creative proposals or authorized artifacts through available connected tools.",
+        "shortDescription": "Play the instruments"
+      }
+    }
+  },
+  "name": "metacarp",
+  "repository": "https://github.com/the-static-collective/metaCARP",
+  "version": "0.2.0"
+}
