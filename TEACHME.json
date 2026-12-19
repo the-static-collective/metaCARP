@@ -1,0 +1,46 @@
+{
+  "schema": "static.teachme/v1",
+  "repository": "the-static-collective/metaCARP",
+  "purpose": "Bounded deterministic score compiler and local playable instrument composition.",
+  "useme": "README.md",
+  "capabilities": [
+    {
+      "id": "score.compile",
+      "summary": "Expand native or nested instrument score into bounded events",
+      "inputs": [
+        "score",
+        "instrument-definitions"
+      ],
+      "outputs": [
+        "event-sequence"
+      ],
+      "effects": [
+        "none"
+      ],
+      "source": "core.js",
+      "state": "implemented"
+    }
+  ],
+  "neighbors": [
+    {
+      "repository": "the-static-collective/CANNON",
+      "relation": "prospective discovery input"
+    },
+    {
+      "repository": "the-static-collective/static-workbench",
+      "relation": "prospective human intention input"
+    },
+    {
+      "repository": "the-static-collective/free-graph",
+      "relation": "prospective provenance graph"
+    },
+    {
+      "repository": "the-static-collective/fogGlass",
+      "relation": "prospective ambiguity instrument"
+    },
+    {
+      "repository": "the-static-collective/convergent-codec",
+      "relation": "prospective exact compression instrument"
+    }
+  ]
+}
